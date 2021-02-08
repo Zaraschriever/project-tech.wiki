@@ -16,4 +16,4 @@ Een datingsapp waarin je niet alleen met je potentiële nieuwe liefde vindt, maa
 - Filters opgeven 
 
 ## Wireflow
-<img src="/images/wireflow.png" width="375px" alt="homepagina">
+<img src="/images/wireframe.png" width="375px" alt="">
