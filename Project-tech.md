@@ -16,3 +16,4 @@ Een datingsapp waarin je niet alleen met je potentiële nieuwe liefde vindt, maa
 - Filters opgeven 
 
 ## Wireflow
+![](project-tech/images/wireflow.png)
