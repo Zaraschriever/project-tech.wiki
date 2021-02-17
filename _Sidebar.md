@@ -8,4 +8,4 @@
 ## Back-end
 
 ## Front-end
-* [Concept](https://github.com/Zaraschriever/project-tech/wiki/Project-tech)
+* [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
