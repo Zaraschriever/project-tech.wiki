@@ -1,4 +1,3 @@
-# Week 1
 ## Concept
 Een "datingsapp" voor het vinden van een nieuw hondje, het baasje maakt een profiel aan voor de hond en jij maakt een profiel aan voor jezelf. Wanneer je elkaar allebei leuk vindt krijg je een match en heb je misschien wel je nieuwe hondje gevonden!
 
