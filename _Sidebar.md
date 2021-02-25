@@ -5,7 +5,7 @@
 * [Wireframe](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#wireflow)
 
 
-## Back-end
+## [Back-end](https://github.com/Zaraschriever/project-tech/wiki/Back-end)
 
-## Front-end
+## [Front-end](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
 * [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
