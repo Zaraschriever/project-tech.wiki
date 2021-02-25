@@ -17,4 +17,4 @@ Een "datingsapp" voor het vinden van een nieuw hondje, het baasje maakt een prof
 - De gebruiker moet filters kunnen opgeven .
 
 ## Wireflow
-<img src="/images/wireframe.png" width="375px" alt="">
+![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/wireflow.png)
