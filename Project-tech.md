@@ -20,14 +20,16 @@ Een "datingsapp" voor het vinden van een nieuw hondje, het baasje maakt een prof
 ## Wireflow
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/wireflow.png)
 
+## Mijn code editor
+Voor blok-tech werkte ik altijd met Atom, aan het begin van het blok zag ik dat heel veel mensen met Visual Studio Code werkte en in veel instructie video's werd er hier ook mee gewerkt. Ik ging VSC daarom ook maar is proberen en vond het veel fijner werken, ik werk daarom nu ook met Visual Studio Code als editor.
+
 ## Development tooling
 **Teksteditors-thema's**
 
-Ik heb alle kleur thema's even uitgeprobeerd, het light thema heb ik een tijdje gebruikt die vond ik overdag wel fijn werken zodat het met veel licht ook goed leesbaar bleef. Maar als het wat donkerder is vind ik deze al snel te vel en krijg ik pijn aan mn ogen na een tijdje. 
-
-Ik ben daarom weer de het dark thema gaan gebruiken, ik heb nu de high contrast ingesteld omdat ik deze lekker duidelijk en overzichtelijk vind.
+Ik heb alle kleur thema's die VSC heeft even uitgeprobeerd, het light thema heb ik een tijdje gebruikt die vond ik overdag wel fijn werken zodat het met veel licht ook goed leesbaar bleef. Maar als het wat donkerder is vind ik deze al snel te vel en krijg ik na een tijdje pijn aan mijn ogen. Ik ben daarom weer het dark theme gaan gebruiken.
 
 **Instellingen voor teksteditor**
+Ik heb hier nog geen aanpassingen in gedaan, ik vind het font zoals die nu is heel fijn lezen dus ik heb deze ook zo gehouden. Ik heb wel een beetje geëxperimenteerd met de font-size door deze groter te maken maar ik raakte hierdoor een beetje het overzicht kwijt op de pagina, dus de font-size hou ik op 14px.
 
 **Extensies voor teksteditors**
 
@@ -35,24 +37,24 @@ Ik ben daarom weer de het dark thema gaan gebruiken, ik heb nu de high contrast 
 
 ## Linters and formatters
 
-Voor het 'opschonen' van je code gebruik je linters en formatters, ik heb voor mijn project één linter en één formater geïnstalleerd. Als linter heb ik ESLint gekozen en de formatter die ik geïnstalleerd heb is prettier.
+Voor het 'opschonen' van je code gebruik je _linters_ en _formatters_, ik heb voor mijn project één _linter_ en één _formater_ geïnstalleerd. Als _linter_ heb ik _ESLint_ gekozen en de _formatter_ die ik geïnstalleerd heb is _prettier_.
 
 **ESLint**
 
-Eslint is een opensource JavaScript hulpprogramma, het helpt je bij het vinden van problemen in je code en deze op te lossen. Als ontwikkelaar kan je zelf je linting-regels maken.
+_Eslint_ is een opensource JavaScript hulpprogramma, het helpt je bij het vinden van problemen in je code en deze op te lossen. Als ontwikkelaar kan je zelf je linting-regels maken.
 
-Ik heb ESLint geïnstalleerd.
+Ik heb _ESLint_ geïnstalleerd.
 
-Bron: 
+Bron(nen): 
 * ESLint. (z.d.). user-guide. getting-started. Geraadpleegd op 1 maart 2021, van [https://eslint.org/docs/user-guide/getting-started](https://eslint.org/docs/user-guide/getting-started)
 * Youtube. ESLint + Prettier + VS Code by Wes Bos. Geraadpleegd op 1 maart 2021, van [https://www.youtube.com/watch?v=lHAeK8t94as](https://www.youtube.com/watch?v=lHAeK8t94as)
 * ESLint. (z.d.). about. Geraadpleegd op 1 maart 2021, van [https://eslint.org/docs/about/](https://eslint.org/docs/about/)
 
 **Prettier**
 
-Prettier is een 'eigenzinnige codeformatter', het enige dat prettier eigenlijk doet is het consistent maken van je code. Het houdt rekening met de regellengte en zet je code bijvoorbeeld onder elkaar wanneer de regel te lang wordt.
+_Prettier_ is een 'eigenzinnige codeformatter', het enige dat _prettier_ eigenlijk doet is het consistent maken van je code. Het houdt rekening met de regellengte en zet je code bijvoorbeeld onder elkaar wanneer de regel te lang wordt.
 
-Bron: 
+Bron(nen): 
 * Prettier. (z.d.). What is Prettier? · Prettier. Geraadpleegd op 1 maart 2021, van [https://prettier.io/docs/en/](https://prettier.io/docs/en/)
 
 
