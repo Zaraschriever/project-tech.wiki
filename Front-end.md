@@ -21,3 +21,9 @@ https://en.wikipedia.org/wiki/Progressive_enhancement
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/codeplan.png)
 
 ## Feedback
+
+## Scope / Hoisting
+
+## Context
+
+## Closure
