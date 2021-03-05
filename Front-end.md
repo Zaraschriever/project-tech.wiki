@@ -97,6 +97,7 @@ Met _stopPropagation_ kan je de actie van een _handler _stoppen, dit kan je bijv
 De meeste events hebben een default actie, deze zorgt ervoor dat als je ergens op klikt er ook een bijpassende gebeurtenis plaatst vind. Bijvoorbeeld wanneer je op een link klikt wordt je naar de source van die link gestuurd. Als je dit niet wilt kan je dit stoppen door _preventDefault_ te gebruiken.
 
 **Pointer events**
+
 Mouse clicks:
 * mouse up (click)
 * mousemove
