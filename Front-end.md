@@ -28,4 +28,12 @@ https://en.wikipedia.org/wiki/Progressive_enhancement
 
 ## Closure
 
+## Samenvattingen
+### Hoofdstuk 4
+### Hoofdstuk 5
+### Hoofdstuk 13
+### Hoofdstuk 14
+### Hoofdstuk 15
+### Hoofdstuk 18
+
 ## Gebruikte bronnen
