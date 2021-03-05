@@ -8,8 +8,8 @@
 ## [Back-end](https://github.com/Zaraschriever/project-tech/wiki/Back-end)
 
 ## [Front-end](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
-* [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
-* [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
+* [Progressive enhancement](https://github.com/Zaraschriever/project-tech/wiki/Front-end#progressive-enhancement-findings)
+* [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end#codeplan)
 * [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
 * [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
 * [Codeplan](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
