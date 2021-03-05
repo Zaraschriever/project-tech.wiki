@@ -10,10 +10,10 @@
 * [Development tooling](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#development-tooling)
 
 ## [Back-end](https://github.com/Zaraschriever/project-tech/wiki/Back-end)
-*[Comand line](https://github.com/Zaraschriever/project-tech/wiki/Back-end#comand-line)
-*[Package](https://github.com/Zaraschriever/project-tech/wiki/Back-end#package)
-*[Serve en template](https://github.com/Zaraschriever/project-tech/wiki/Back-end#serve-en-template)
-*[Database diagram](https://github.com/Zaraschriever/project-tech/wiki/Back-end#database-diagram)
+* [Comand line](https://github.com/Zaraschriever/project-tech/wiki/Back-end#comand-line)
+* [Package](https://github.com/Zaraschriever/project-tech/wiki/Back-end#package)
+* [Serve en template](https://github.com/Zaraschriever/project-tech/wiki/Back-end#serve-en-template)
+* [Database diagram](https://github.com/Zaraschriever/project-tech/wiki/Back-end#database-diagram)
 
 ## [Front-end](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
 * [Progressive enhancement](https://github.com/Zaraschriever/project-tech/wiki/Front-end#progressive-enhancement-findings)
