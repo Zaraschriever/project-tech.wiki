@@ -23,6 +23,14 @@ https://en.wikipedia.org/wiki/Progressive_enhancement
 ## Feedback
 
 ## Scope / Hoisting
+Scope zorgt ervoor dat je code meer opvalt, minder fouten bevat en een krachtiger ontwerppatroon heeft. Scope bepaald de zichtbaarheid van variabelen en andere bronnen in codes. Dit zorgt onder andere voor beveiliging van je code.
+
+In JavaScript zijn er twee soorten scope; 
+- Local scope: variabelen die binnen een functie zijn gedefinieerd
+- global scope: variabelen die buiten een functie zijn gedefinieerd 
+
+Waarom local gebruiken; 
+
 
 ## Context
 
