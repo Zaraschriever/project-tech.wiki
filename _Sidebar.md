@@ -1,9 +1,13 @@
 ## [Project-tech](https://github.com/Zaraschriever/project-tech/wiki/Project-tech)
 * [Concept](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#concept)
+* [Doelgroep](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#doelgroep)
 * [Job stories](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#job-storys)
+* [Gekozen job story](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#gekozen-job-story)
 * [Requirements](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#Requirements)
-* [Wireframe](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#wireflow)
-
+* [Wireflow](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#wireflow)
+* [Git strategy](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#git-strategy)
+* [Mijn code editor](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#Mijn-code-editor)
+* [Development tooling](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#development-tooling)
 
 ## [Back-end](https://github.com/Zaraschriever/project-tech/wiki/Back-end)
 
