@@ -27,3 +27,5 @@ https://en.wikipedia.org/wiki/Progressive_enhancement
 ## Context
 
 ## Closure
+
+## Gebruikte bronnen
