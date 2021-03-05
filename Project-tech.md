@@ -17,8 +17,12 @@ Een "datingsapp" voor het vinden van een nieuw hondje, het baasje maakt een prof
 - De gebruiker moet een profiel aan kunnen maken.
 - De gebruiker moet filters kunnen opgeven .
 
+## Vergelijkbare applicaties
+
 ## Wireflow
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/wireflow.png)
+
+## Git strategy
 
 ## Mijn code editor
 Voor blok-tech werkte ik altijd met Atom, aan het begin van het blok zag ik dat heel veel mensen met Visual Studio Code werkte en in veel instructie video's werd er hier ook mee gewerkt. Ik ging VSC daarom ook maar is proberen en vond het veel fijner werken, ik werk daarom nu ook met Visual Studio Code als editor.
