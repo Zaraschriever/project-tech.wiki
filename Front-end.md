@@ -12,9 +12,11 @@ Iedereen krijgt dus in ieder geval de content van de pagina te zien, de meer gen
 * Verbeterd gedrag wordt geleverd door onopvallend , extern gekoppeld JavaScript.
 * De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd.
 
-https://en.wikipedia.org/wiki/Progressive_enhancement
+**Bronnen**
 
-[https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
 
 ## Codeplan
 
@@ -29,7 +31,21 @@ In JavaScript zijn er twee soorten scope;
 - Local scope: variabelen die binnen een functie zijn gedefinieerd
 - global scope: variabelen die buiten een functie zijn gedefinieerd 
 
-Waarom local gebruiken; 
+**Local scope**
+
+Een local scope kan je alleen gebruiken in de fuctie waarin die staat, je kan hierdoor variabelen met dezelfde naam in verschillende functies gebruiken. Omdat de variabelen binnen een functie zijn gedefineerd zijn deze niet zichtbaar van buiten de functie.
+
+`function sayHello () {
+  const hello = 'hello'
+  console.log(hello)
+}`
+
+**Global scope**
+
+Omdat een global scope buiten een functie staat kan je deze in alle functies gebruiken. Omdat de variabelen buiten de functie staan hebben alle scripts en functies er toegang tot.
+
+`const globalVariable = 'some value'`
+
 
 
 ## Context
