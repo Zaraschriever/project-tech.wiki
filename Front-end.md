@@ -24,7 +24,7 @@ Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. 
 
 ## Feedback
 
-## Scope / Hoisting
+## Scope 
 Scope zorgt ervoor dat je code meer opvalt, minder fouten bevat en een krachtiger ontwerppatroon heeft. Scope bepaald de zichtbaarheid van variabelen en andere bronnen in codes. Dit zorgt onder andere voor beveiliging van je code.
 
 In JavaScript zijn er twee soorten scope; 
@@ -57,6 +57,8 @@ Scope en context lijken op elkaar, het verschil is dat scope betrekking heeft op
 Context wordt bepaald door hoe een functie wordt aangeroepen
 
 ## Closure
+
+## Hoisting
 
 ## Samenvattingen
 
