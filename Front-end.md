@@ -35,20 +35,26 @@ In JavaScript zijn er twee soorten scope;
 
 Een local scope kan je alleen gebruiken in de fuctie waarin die staat, je kan hierdoor variabelen met dezelfde naam in verschillende functies gebruiken. Omdat de variabelen binnen een functie zijn gedefineerd zijn deze niet zichtbaar van buiten de functie.
 
-`function sayHello () {
+```ruby
+ function sayHello () {
   const hello = 'hello'
   console.log(hello)
-}`
+}
+```
 
 **Global scope**
 
 Omdat een global scope buiten een functie staat kan je deze in alle functies gebruiken. Omdat de variabelen buiten de functie staan hebben alle scripts en functies er toegang tot.
 
-`const globalVariable = 'some value'`
-
+```ruby
+const globalVariable = 'some value'
+```
 
 
 ## Context
+Scope en context lijken op elkaar, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. 
+
+Context wordt bepaald door hoe een functie wordt aangeroepen
 
 ## Closure
 
