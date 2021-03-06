@@ -19,6 +19,7 @@ De app is bedoeld voor iedereen die opzoek is naar een hond.
 
 ## Requirements
 - Optie om een hond te liken of disliken.
+- De gebruiker moet een match weer kunnen verwijderen.
 - Optie om te chatten met het baasje van jou match.
 - De gebruiker moet een profiel aan kunnen maken.
 - De gebruiker moet filters kunnen opgeven .
