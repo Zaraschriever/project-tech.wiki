@@ -52,9 +52,10 @@ const globalVariable = 'some value'
 
 
 ## Context
-Scope en context lijken op elkaar, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. 
+Scope en context lijken op elkaar, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. Context wordt bepaald door hoe een functie wordt aangeroepen. 
 
-Context wordt bepaald door hoe een functie wordt aangeroepen
+
+Context is de waarde van het trefwoord `this`, dat is een verwijzing naar het object dat de momenteel uitgevoerde code of functie waarnaar gekeken wordt, "bezit".
 
 ## Closure
 
