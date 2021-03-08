@@ -33,4 +33,4 @@ Beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil down
 
 ## Database diagram
 
-## Gebruikte bronnen
+## Peer review
