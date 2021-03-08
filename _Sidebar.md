@@ -10,7 +10,7 @@
 * [Development tooling](https://github.com/Zaraschriever/project-tech/wiki/Project-tech#development-tooling)
 
 ## [Back-end](https://github.com/Zaraschriever/project-tech/wiki/Back-end)
-* [Comand line](https://github.com/Zaraschriever/project-tech/wiki/Back-end#comand-line)
+* [Comand line](https://github.com/Zaraschriever/project-tech/wiki/Back-end#Comand-line)
 * [Package](https://github.com/Zaraschriever/project-tech/wiki/Back-end#package)
 * [Serve en template](https://github.com/Zaraschriever/project-tech/wiki/Back-end#serve-en-template)
 * [Database diagram](https://github.com/Zaraschriever/project-tech/wiki/Back-end#database-diagram)
