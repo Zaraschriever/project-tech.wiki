@@ -34,3 +34,4 @@ Beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil down
 ## Database diagram
 
 ## Peer review
+[Bekijk peer review pdf](https://github.com/Zaraschriever/project-tech/blob/master/images/peerreview.pdf)
