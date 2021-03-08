@@ -14,6 +14,7 @@
 * [Package](https://github.com/Zaraschriever/project-tech/wiki/Back-end#package)
 * [Serve en template](https://github.com/Zaraschriever/project-tech/wiki/Back-end#serve-en-template)
 * [Database diagram](https://github.com/Zaraschriever/project-tech/wiki/Back-end#database-diagram)
+* [Peer review] (https://github.com/Zaraschriever/project-tech/blob/master/images/peerreview.pdf)
 
 ## [Front-end](https://github.com/Zaraschriever/project-tech/wiki/Front-end)
 * [Progressive enhancement](https://github.com/Zaraschriever/project-tech/wiki/Front-end#progressive-enhancement-findings)
