@@ -55,43 +55,105 @@ Globale variabelen worden pas verwijderd wanneer het browservenster wordt afgesl
  function sayHello () {
 }
 ```
-https://peterned.home.xs4all.nl/tutorial/scope.html
 
-https://www.w3schools.com/js/js_scope.asp
+**Bronnen**
+
+JavaScript Scope. (z.d.). www.w3schools.com. Geraadpleegd op 18 februari 2021, van https://www.w3schools.com/js/js_scope.asp
+
+javascript - Scope. (z.d.). peterned.home.xs4all.nl. Geraadpleegd op 22 februari 2021, van https://peterned.home.xs4all.nl/tutorial/scope.html
 
 ## Context
-Scope en context lijken op elkaar, maar zijn niet hetzelfde, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. Context wordt bepaald door hoe een functie wordt aangeroepen. Een functie aanroep bevat zowel een scope als een context.
+Scope en context lijken op elkaar, maar zijn niet hetzelfde, het verschil is dat scope betrekking heeft op de functie en context verwijst naar het object waar een functie bij hoort. Context wordt bepaald door hoe een functie wordt aangeroepen. Elke functie bevat zowel een scope als een context.
 
 Context is de waarde van het trefwoord `this`, dat is een verwijzing naar het object dat de momenteel uitgevoerde code of functie waarnaar gekeken wordt, "bezit".
 
-De waarde van het `this` trefwoord hangt af van het object waarop de functie wordt uitgevoerd, `this` heeft daarom ook verschillende waardes afhankelijk van waar het gebruikt wordt. Er zijn verschillende manieren om `this` aan te roepen.
+De waarde van het `this` trefwoord hangt af van het object waarop de functie wordt uitgevoerd, `this` heeft daarom ook verschillende waardes afhankelijk van waar het gebruikt wordt.
 
+```ruby
+var obj = {
+    foo: function() {
+        return this;   
+    }
+};
 
+obj.foo() === obj;
+``` 
 
+Een functie kan ook aangeroepen worden met `new`, in plaats van `obj`. Hiermee maak je van een object een instantie, dat kan je zien in de volgende code.
 
-
-https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
-
-## Closure
-Closure is een functie die toegang heeft tot de variabele vanuit de scope van een andere functie. Door een functie binnen een functie te zetten, kan je hier dus toegang tot krijgen. 
-
-Door middel van closure kan je globale variabelen privé maken, of te wel lokaal maken. 
-
-var a = 4;
-function myFunction() {
-  return a * a;
+```ruby
+function foo() {
+    alert(this);
 }
 
-In het voorbeeld hier boven is a een globale variabelen, die dus zichtbaar is in de browser. Wanneer je wilt dat de globale variabelen niet zichtbaar is kan je hier dus closure voor gebruiken.
+foo()
+new foo() 
+``` 
 
+**Bronnen**
 
-https://www.w3schools.com/js/js_function_closures.asp
-https://www.youtube.com/watch?v=yiEeiMN2Khs
+Gupta, D. (2021, 22 februari). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Medium. https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
+Witkowski, M. (2021, 22 februari). The many faces of `this` in javascript - Pragmatists. Medium. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+
+## Closure
+Closure de combinatie van een functieobject en een scope, deze heeft toegang tot de variabele vanuit de scope van een andere functie. Closure geeft vanuit de functie toegang tot de buitenste scope. Door een functie binnen een functie te zetten, kan je hier dus toegang tot krijgen. 
+
+Met behulp van closure is het mogelijk om bijvoorbeeld de privacy van gegevens te bewaren. Wanneer je closure gebruikt zit de `inner function` namelijk in de `outer function`. De `inner function` heeft wel toegang tot de `outer function` waarin deze zich bevindt, maar van buiten de functie heb je hier geen toegang toe.
+
+```ruby
+function buildName(name) { 
+    var greeting = "Hello, " + name + "!"; 
+    var sayName = function() {
+        var welcome = greeting + " Welcome!";
+        console.log(greeting); 
+    };
+    return sayName; 
+}
+
+var sayMyName = buildName ( "John" );
+```
+In het voorbeeld hier boven in `sayName` de `inner function` en `buildName` de `outer function`. De innerfunction heeft zoals je kan zien nu toegang tot de variabelen in de outerfunction. De variabelen uit beide functies vormen namelijk samen de return.
+
+**Bronnen**
+
+Closures in Javascript for beginners. (z.d.). CodinGame. Geraadpleegd op 5 maart 2021, van https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners
+
+JavaScript Function Closures. (z.d.). www.w3schools.com. Geraadpleegd op 6 maart 2021, van https://www.w3schools.com/js/js_function_closures.asp
+
+JavaScript Tutorials. (z.d.). JavaScript Closures 101: What is a closure? YouTube. Geraadpleegd op 8 maart 2021, van https://www.youtube.com/watch?v=yiEeiMN2Khs
+
+Web Dev Simplified. (2021, 8 maart). Learn Closures In 7 Minutes. YouTube. https://www.youtube.com/watch?v=3a0I8ICR1Vg
 
 ## Hoisting
-Hoisting is de default
+Hoisting is een JavaScript-mechanisme waarbij variabelen en functie verklaringen naar boven worden geplaatst voordat de code wordt uitgevoerd. Het wordt niet letterlijk bovenaan de code geplaatst, het blijft staan op de plek waar het getypt is. Hoisting zorgt er alleen voor dat deze variabelen en functie verklaringen als eerst uitgevoerd worden.
 
-Een variabele kan worden gedeclareerd nadat 
+Kijk maar naar de volgende voorbeelden;
+
+```ruby
+function myName(name) {
+  console.log("My name is " + name);
+}
+
+myName("Zara");
+```
+
+```ruby
+myName("Zara");
+
+function myName(name) {
+  console.log("My name is " + name);
+}
+
+```
+
+Beide codes doen precies hetzelfde, ondanks dat bij de ene `myName` boven de functie staat en bij de andere eronder. Dit zou niet het geval zijn als er geen hoisting zou zijn.
+
+**Bronnen**
+
+JavaScript Hoisting. (z.d.). www.w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp
+
+Wakio, M. (z.d.). Understanding Hoisting in JavaScript. DigitalOcean. Geraadpleegd op 9 maart 2021, van https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript
 
 ## Samenvattingen
 
@@ -111,8 +173,6 @@ Stack is een data structure waar je waardes kan pushen en poppen, dit betekend i
 
 **Objects:**
 Je kan een object maken door curly braces te gebruiken. Als je een lijst hebt met verschillende properties kan je deze gescheiden houden doormiddel van komma’s. Het verschil tussen properties en objecten is dat je properties met elkaar kan vergelijken met objecten kan dit niet.
-
-### Hoofdstuk 5
 
 ### Hoofdstuk 13: Javascript and the browser
 In 1950 zijn computer netwerken ontstaan, pas 30 jaar later waren al deze netwerken met elkaar te verbinden. Alle machines die met het internet zijn verbonden hebben een IP-adres, hiermee worden berichten tussen deze machines gestuurd. IP-adressen zijn lang en moeilijk te onthouden, daarom zijn deze te vervangen voor een domeinnaam.
@@ -193,6 +253,4 @@ Wanneer je een formulier op een website hebt ingevuld en verstuurd, maakt de bro
 **Fetch**
 Fetch is de interface waarmee de JavaScript browser HTTP verzoeken kan doen. Wanneer fetch wordt opgeroepen krijgt de browser een promise terug.
 
-**HTTPS** is een beveiligd protocol, dit zorgt ervoor dat het moeilijker is om de data op de website te vinden en deze te gebruiken. Zo worden gevoelige informatie zoals wachtwoorden en bankgegevens veilig gesteld. Wanneer https:// in de URL van een website staat betekend dit dus dat het een veilige website is
-
-## Gebruikte bronnen
+**HTTPS** is een beveiligd protocol, dit zorgt ervoor dat het moeilijker is om de data op de website te vinden en deze te gebruiken. Zo worden gevoelige informatie zoals wachtwoorden en bankgegevens veilig gesteld. Wanneer https:// in de URL van een website staat betekend dit dus dat het een veilige website is.
