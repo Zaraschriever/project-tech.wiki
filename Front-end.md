@@ -25,7 +25,7 @@ Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. 
 ## Feedback
 
 ## Scope 
-Scope zorgt ervoor dat je code meer opvalt, minder fouten bevat en een krachtiger ontwerppatroon heeft. Scope bepaald de zichtbaarheid van variabelen en andere bronnen in codes. Dit zorgt onder andere voor beveiliging van je code.
+Een scope bepaalt welke variabelen tijdens de uitvoer van het script zichtbaar zijn op de server, ook bepaalt het bij welk object de code hoort. Hierdoor bepaald scope de zichtbaarheid van variabelen en andere bronnen in codes. Dit zorgt onder andere voor beveiliging van je code. Maar het bevorderd ook de efficiëntie van je code en helpt bij het opsporen van bugs.
 
 In JavaScript zijn er twee soorten scope; 
 - Local scope: variabelen die binnen een functie zijn gedefinieerd
@@ -33,33 +33,65 @@ In JavaScript zijn er twee soorten scope;
 
 **Local scope**
 
-Een local scope kan je alleen gebruiken in de fuctie waarin die staat, je kan hierdoor variabelen met dezelfde naam in verschillende functies gebruiken. Omdat de variabelen binnen een functie zijn gedefineerd zijn deze niet zichtbaar van buiten de functie.
+Een local scope kan je alleen gebruiken in de functie waarin die staat, je kan hierdoor variabelen met dezelfde naam in verschillende functies gebruiken. Omdat de variabelen binnen een functie zijn gedefinieerd zijn deze niet zichtbaar en toegankelijk van buiten de functie.
+
+Doordat de variabelen in de functie zijn gedefinieerd, kan je variabelen dezelfde naam geven als ze in verschillende functies gebruikt. De variabelen worden gemaakt op het moment dat de functie start en wordt weer verwijderd wanneer deze voltooid is.
 
 ```ruby
  function sayHello () {
   const hello = 'hello'
-  console.log(hello)
 }
 ```
 
 **Global scope**
 
-Omdat een global scope buiten een functie staat kan je deze in alle functies gebruiken. Omdat de variabelen buiten de functie staan hebben alle scripts en functies er toegang tot.
+Omdat een global scope buiten een functie staat kan je deze in alle functies gebruiken. Omdat de variabelen buiten de functie staan hebben alle scripts en functies op de webpagina er toegang tot.
+
+Globale variabelen worden pas verwijderd wanneer het browservenster wordt afgesloten in tegenstelling tot bij de local scope. 
 
 ```ruby
-const globalVariable = 'some value'
-```
+  const hello = 'hello'
 
+ function sayHello () {
+}
+```
+https://peterned.home.xs4all.nl/tutorial/scope.html
+
+https://www.w3schools.com/js/js_scope.asp
 
 ## Context
-Scope en context lijken op elkaar, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. Context wordt bepaald door hoe een functie wordt aangeroepen. 
-
+Scope en context lijken op elkaar, maar zijn niet hetzelfde, het verschil is dat scope betrekking heeft op de zichtbaarheid van variabelen en context verwijst naar het object waar een functie bij hoort. Context wordt bepaald door hoe een functie wordt aangeroepen. Een functie aanroep bevat zowel een scope als een context.
 
 Context is de waarde van het trefwoord `this`, dat is een verwijzing naar het object dat de momenteel uitgevoerde code of functie waarnaar gekeken wordt, "bezit".
 
+De waarde van het `this` trefwoord hangt af van het object waarop de functie wordt uitgevoerd, `this` heeft daarom ook verschillende waardes afhankelijk van waar het gebruikt wordt. Er zijn verschillende manieren om `this` aan te roepen.
+
+
+
+
+
+https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
 ## Closure
+Closure is een functie die toegang heeft tot de variabele vanuit de scope van een andere functie. Door een functie binnen een functie te zetten, kan je hier dus toegang tot krijgen. 
+
+Door middel van closure kan je globale variabelen privé maken, of te wel lokaal maken. 
+
+var a = 4;
+function myFunction() {
+  return a * a;
+}
+
+In het voorbeeld hier boven is a een globale variabelen, die dus zichtbaar is in de browser. Wanneer je wilt dat de globale variabelen niet zichtbaar is kan je hier dus closure voor gebruiken.
+
+
+https://www.w3schools.com/js/js_function_closures.asp
+https://www.youtube.com/watch?v=yiEeiMN2Khs
 
 ## Hoisting
+Hoisting is de default
+
+Een variabele kan worden gedeclareerd nadat 
 
 ## Samenvattingen
 
