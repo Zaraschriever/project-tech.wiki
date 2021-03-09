@@ -22,8 +22,6 @@ Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. 
 
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/codeplan.png)
 
-## Feedback
-
 ## Scope 
 Een scope bepaalt welke variabelen tijdens de uitvoer van het script zichtbaar zijn op de server, ook bepaalt het bij welk object de code hoort. Hierdoor bepaald scope de zichtbaarheid van variabelen en andere bronnen in codes. Dit zorgt onder andere voor beveiliging van je code. Maar het bevorderd ook de efficiëntie van je code en helpt bij het opsporen van bugs.
 
