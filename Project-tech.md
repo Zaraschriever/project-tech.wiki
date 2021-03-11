@@ -103,5 +103,3 @@ Bron(nen):
 * Prettier. (z.d.). What is Prettier? · Prettier. Geraadpleegd op 1 maart 2021, van [https://prettier.io/docs/en/](https://prettier.io/docs/en/)
 
 
-## Gebruikte bronnen
-
