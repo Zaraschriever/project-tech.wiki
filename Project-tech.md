@@ -25,7 +25,9 @@ De app is bedoeld voor iedereen die opzoek is naar een hond.
 - De gebruiker moet filters kunnen opgeven .
 
 ## Vergelijkbare applicaties
-Vergelijkbare dating applicaties die ook het like en dislike ............. hebben.
+Alhoewel mijn applicatie niet echt een datingssite is werkt het wel op de zelfde manier als de meeste datingssites. Daarom heb ik een aantal datingssites onderzocht, om inspiratie op te doen voor mijn eigen applicatie. Ik heb gekeken naar de datingapps; Tinder, Bumble en Badoo. Deze werken alle drie mert het like en dislike mechanisme dat ik ook wil gaan gebruiken.
+
+**Tinder:**
 
 ## Wireflow
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/wireflow.png)
