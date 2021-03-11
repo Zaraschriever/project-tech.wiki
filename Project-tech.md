@@ -49,13 +49,21 @@ Alhoewel mijn applicatie niet echt een datingssite is werkt het wel op de zelfde
 
 Mijn meest gebruikte git commands:
 
-* Git init: create a repository
-* 
+* `mkdir`  (map aanmaken)
+* `touch `  (bestand aanmaken)
+* `cd`  (naar map navigeren)
+* `ls`  (laat bestanden in map zien)
+* `pwd`  (laat zien waar je bent)
+* `rm `  (verwijderen)
 
 Naar github pushen:
 * `Git add .`  (selecteert alles)
 * `Git commit -m "Initial commit"`  (Bericht toe voegen)
 * `Git push origin master`   (pusht naar github)
+
+**Bronnen**
+
+Basic Git commands | Bitbucket Data Center and Server 7.11. (z.d.). Atlassian Documentation. Geraadpleegd op 3 maart 2021, van https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
 
 ## Mijn code editor
 Voor blok-tech werkte ik altijd met Atom, aan het begin van het blok zag ik dat heel veel mensen met Visual Studio Code werkte en in veel instructie video's werd er hier ook mee gewerkt. Ik ging VSC daarom ook maar is proberen en vond het veel fijner werken, ik werk daarom nu ook met Visual Studio Code als editor.
