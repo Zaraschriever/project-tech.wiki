@@ -4,7 +4,7 @@
 Een "datingsapp" voor het vinden van een nieuw hondje, het baasje maakt een profiel aan voor de hond en jij maakt een profiel aan voor jezelf. Wanneer je elkaar allebei leuk vindt krijg je een match en heb je misschien wel je nieuwe hondje gevonden!
 
 ## Doelgroep
-De app is bedoeld voor iedereen die opzoek is naar een hond. 
+De app is bedoeld voor iedereen die opzoek is naar een hond. Maar natuurlijk ook mensen die hun hond willen verkopen.
 
 ## Job Story's
 1. Wanneer ik een hond zoek, wil ik dat ik kan filteren op mijn eisen, zodat ik een hond vind die ik leuk vindt.
@@ -46,6 +46,16 @@ Alhoewel mijn applicatie niet echt een datingssite is werkt het wel op de zelfde
 ![](https://github.com/Zaraschriever/project-tech/blob/main/project-tech/images/wireflow.png)
 
 ## Git strategy
+
+Mijn meest gebruikte git commands:
+
+* Git init: create a repository
+* 
+
+Naar github pushen:
+* `Git add .`  (selecteert alles)
+* `Git commit -m "Initial commit"`  (Bericht toe voegen)
+* `Git push origin master`   (pusht naar github)
 
 ## Mijn code editor
 Voor blok-tech werkte ik altijd met Atom, aan het begin van het blok zag ik dat heel veel mensen met Visual Studio Code werkte en in veel instructie video's werd er hier ook mee gewerkt. Ik ging VSC daarom ook maar is proberen en vond het veel fijner werken, ik werk daarom nu ook met Visual Studio Code als editor.
