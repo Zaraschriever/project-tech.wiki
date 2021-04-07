@@ -102,4 +102,20 @@ _Prettier_ is een 'eigenzinnige codeformatter', het enige dat _prettier_ eigenli
 Bron(nen): 
 * Prettier. (z.d.). What is Prettier? · Prettier. Geraadpleegd op 1 maart 2021, van [https://prettier.io/docs/en/](https://prettier.io/docs/en/)
 
+## Deploy
+
+Voor het deployen heb ik gekozen om mijn app online te zetten met Heroku. Met de volgende link ga je naar mijn app!
+
+https://doggy-match.herokuapp.com/
+
+
+**Bronnen:**
+
+* Jonny Kalambay. (2018, 21 juli). Deploy your first App with Heroku and Node.js. YouTube. https://www.youtube.com/watch?v=MxfxiR8TVNU&ab_channel=JonnyKalambay
+* Esterling Accime. (2019, 18 november). How to deploy a MERN Stack App to Heroku. YouTube. https://www.youtube.com/watch?v=5PaUiPyBDJY&t=298s
+* Connecting to a Private or Shield Heroku Postgres Database via PrivateLink | Heroku Dev Center. (z.d.). Heroku. Geraadpleegd op 8 april 2021, van https://devcenter.heroku.com/articles/heroku-postgres-via-privatelink
+
+
+
+
 
